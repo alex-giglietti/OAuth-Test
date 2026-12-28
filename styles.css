@@ -1,0 +1,21 @@
+:root{--green:#1F4D2B;--fresh:#5FA24A;--sun:#F2B632;--paper:#F8F7F1;--ink:#22282A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 "Source Sans 3",Arial,sans-serif}
+h1,h2,.name{font-family:Bitter,Georgia,serif;color:var(--green);line-height:1.15}
+.test{background:var(--ink);color:#fff;text-align:center;padding:10px 16px;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px}
+.name{font-weight:700;font-size:22px}
+.top{display:grid;gap:36px;padding-top:20px}
+h1{font-size:clamp(34px,6vw,54px);margin:0 0 16px}
+h2{font-size:28px;margin:0 0 12px}
+form{background:#fff;border-top:6px solid var(--fresh);padding:24px;border-radius:6px}
+label{display:block;font-weight:600;margin-bottom:14px}
+input{display:block;width:100%;margin-top:4px;padding:12px;font:inherit;border:1px solid #6d7673;border-radius:4px}
+button{width:100%;padding:14px;border:0;border-radius:4px;background:var(--sun);color:var(--ink);font:700 19px "Source Sans 3",Arial,sans-serif;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--fresh);outline-offset:2px}
+.small{font-size:15px;margin:10px 0 0}
+.price{background:var(--green);color:#fff}
+.price h2{color:#fff}
+.price strong{color:var(--sun);font-size:30px}
+a{color:var(--green)}
+@media(min-width:800px){.top{grid-template-columns:1.2fr 1fr;align-items:start;padding-block:48px}}
